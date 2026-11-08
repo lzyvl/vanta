@@ -1722,3 +1722,7 @@ EXAMPLE SITES: individual designs
 .ar-img::before{content:"";position:absolute;left:12%;right:12%;bottom:0;height:56%;background:linear-gradient(180deg,#2a2a2a,#171717);clip-path:polygon(0 18%,60% 0,100% 12%,100% 100%,0 100%)}
 .ar-img::after{content:"";position:absolute;left:20%;bottom:0;width:20%;height:36%;background:linear-gradient(180deg,#f0d9a0,#d8a64e)}
 .ar-img span{position:absolute;left:1.6cqw;top:1.4cqw;font:400 1.2cqw "Space Mono",ui-monospace,monospace;text-transform:uppercase;background:#e7e5df;padding:.5cqw 1cqw;z-index:2}
+
+/* contact: form removed for now, copy only */
+.contact-grid{grid-template-columns:1fr}
+.contact-copy p{max-width:560px}
