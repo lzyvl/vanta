@@ -279,3 +279,58 @@ EXAMPLE SITES CAROUSEL
 
   go(0);
 })();
+
+
+/* =========================
+ENQUIRY FORM
+Sends without leaving the page. Only shows "sent" once Formspree has accepted it.
+========================= */
+
+(function () {
+  const form = document.querySelector("[data-enquiry]");
+  if (!form || !window.fetch) return;
+
+  const button = form.querySelector("button");
+  const status = form.querySelector(".form-status");
+  const label = button.textContent;
+
+  form.addEventListener("submit", async e => {
+    e.preventDefault();
+    if (button.disabled) return;
+
+    if (form.action.endsWith("YOUR_ID")) {
+      status.textContent = "This form isn't switched on yet. Please try again soon.";
+      return;
+    }
+
+    button.disabled = true;
+    button.textContent = "Sending…";
+    status.textContent = "";
+
+    let ok = false;
+    try {
+      const res = await fetch(form.action, {
+        method: "POST",
+        body: new FormData(form),
+        headers: { Accept: "application/json" }
+      });
+      ok = res.ok;
+    } catch (err) {
+      ok = false;
+    }
+
+    if (ok) {
+      const done = document.createElement("p");
+      done.className = "form-done";
+      done.tabIndex = -1;
+      done.textContent = "Thanks, your request has been sent. We'll reply by email.";
+      form.replaceWith(done);
+      done.focus();
+      return;
+    }
+
+    button.disabled = false;
+    button.textContent = label;
+    status.textContent = "That didn't send. Your details are still here, so please try again.";
+  });
+})();

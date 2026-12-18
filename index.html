@@ -67,7 +67,7 @@
       <div class="car-stage">
         <article class="car-item" data-name="Maison Verre" data-type="Hair salon">
           <div class="site s-hair">
-            <div class="site-bar"><i></i><i></i><i></i><span>maisonverre.co.uk</span></div>
+            <div class="site-bar"><i></i><i></i><i></i><span>maisonverre.example</span></div>
             <div class="hr-nav"><span>Services</span><span>Team</span><b>Maison Verre</b><span>Journal</span><em>Book</em></div>
             <div class="hr-body">
               <div class="hr-copy">
@@ -83,7 +83,7 @@
         </article>
         <article class="car-item" data-name="Halo Audio" data-type="Consumer tech">
           <div class="site s-tech">
-            <div class="site-bar"><i></i><i></i><i></i><span>halo-audio.com</span></div>
+            <div class="site-bar"><i></i><i></i><i></i><span>halo-audio.example</span></div>
             <div class="th-nav"><b></b><span>Overview</span><span>Specs</span><span>Compare</span><span>Support</span><em>Buy</em></div>
             <div class="th-body">
               <small>New</small>
@@ -97,7 +97,7 @@
         </article>
         <article class="car-item" data-name="Osteria Lucia" data-type="Italian restaurant">
           <div class="site s-resto">
-            <div class="site-bar"><i></i><i></i><i></i><span>osterialucia.co.uk</span></div>
+            <div class="site-bar"><i></i><i></i><i></i><span>osterialucia.example</span></div>
             <div class="rs-nav"><span>Menu</span><span>Wine</span><b>Osteria Lucia</b><span>Private dining</span><em>Reserve</em></div>
             <div class="rs-body">
               <small>Cucina di famiglia · Soho</small>
@@ -110,7 +110,7 @@
         </article>
         <article class="car-item" data-name="Forge Strength Club" data-type="Gym &amp; fitness">
           <div class="site s-gym">
-            <div class="site-bar"><i></i><i></i><i></i><span>forgestrength.co.uk</span></div>
+            <div class="site-bar"><i></i><i></i><i></i><span>forgestrength.example</span></div>
             <div class="gy-nav"><b>FORGE</b><span>Classes</span><span>Coaches</span><span>Membership</span><em>JOIN NOW</em></div>
             <div class="gy-body">
               <h4>NO EXCUSES.<br><i>JUST REPS.</i></h4>
@@ -122,13 +122,13 @@
         </article>
         <article class="car-item" data-name="Northwood Architects" data-type="Architecture studio">
           <div class="site s-arch">
-            <div class="site-bar"><i></i><i></i><i></i><span>northwood-architects.co.uk</span></div>
+            <div class="site-bar"><i></i><i></i><i></i><span>northwood.example</span></div>
             <div class="ar-nav"><b>Northwood<br>Architects</b><span>Projects</span><span>Studio</span><span>Journal</span><span>Contact</span></div>
             <div class="ar-body">
               <div class="ar-list">
                 <small>Selected work — 2019–2025</small>
                 <ol><li><i>01</i>House at Hampstead<span>2025</span></li><li><i>02</i>Riverside Lofts<span>2024</span></li><li><i>03</i>The Orchard Barn<span>2023</span></li><li><i>04</i>Kiln Street Studio<span>2022</span></li></ol>
-                <p>Residential and small commercial architecture, RIBA chartered, Bristol &amp; London.</p>
+                <p>Residential and small commercial architecture, Bristol &amp; London.</p>
               </div>
               <div class="ar-img"><span>01 — House at Hampstead</span></div>
             </div>
@@ -439,6 +439,26 @@
       <p>Not ready to commit? We'll create a free example showing how your business could look online.</p>
     </div>
 
+    <!-- Enquiries go to Formspree, which emails them on. -->
+    <form action="https://formspree.io/f/mqpbdlpg" method="POST" class="reveal" data-enquiry>
+      <label>Your name
+        <input name="name" autocomplete="name" maxlength="100" required>
+      </label>
+      <label>Business name
+        <input name="business" autocomplete="organization" maxlength="150" required>
+      </label>
+      <label>Email address
+        <input name="email" type="email" autocomplete="email" inputmode="email" maxlength="200" required>
+      </label>
+      <label>About your business
+        <textarea name="message" rows="4" maxlength="3000" placeholder="What you do, and your current website if you have one"></textarea>
+      </label>
+      <input type="hidden" name="_subject" value="New Vanta preview request">
+      <input class="trap" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button type="submit" class="button">Get my free preview</button>
+      <p class="form-note">We only use your details to reply to you. <a href="privacy.html">Privacy notice</a></p>
+      <p class="form-status" role="status"></p>
+    </form>
   </div>
 </section>
 
@@ -446,7 +466,7 @@
 
 <footer class="dark alt">
   <div class="wrap">
-    <p>VANTA © 2026</p>
+    <p>VANTA © 2026 · <a href="privacy.html">Privacy</a></p>
   </div>
 </footer>
 

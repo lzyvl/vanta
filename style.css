@@ -1723,6 +1723,20 @@ EXAMPLE SITES: individual designs
 .ar-img::after{content:"";position:absolute;left:20%;bottom:0;width:20%;height:36%;background:linear-gradient(180deg,#f0d9a0,#d8a64e)}
 .ar-img span{position:absolute;left:1.6cqw;top:1.4cqw;font:400 1.2cqw "Space Mono",ui-monospace,monospace;text-transform:uppercase;background:#e7e5df;padding:.5cqw 1cqw;z-index:2}
 
-/* contact: form removed for now, copy only */
-.contact-grid{grid-template-columns:1fr}
-.contact-copy p{max-width:560px}
+/* contact form */
+form label{display:flex;flex-direction:column;gap:8px;font-size:15px;color:var(--body)}
+.trap{position:absolute!important;left:-9999px;width:1px;height:1px;padding:0}
+.form-note,.form-status{font-size:15px;line-height:1.45;color:var(--muted)}
+.form-note a,footer a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.form-status:empty{display:none}
+.form-status{color:var(--fg);font-weight:600}
+form .button:disabled{opacity:.6;cursor:default}
+.form-done{font-size:clamp(19px,2.2vw,24px);line-height:1.35;color:var(--fg)}
+.form-done:focus{outline:none}
+
+/* privacy page */
+.legal{max-width:700px}
+.legal h1{font-size:clamp(34px,6vw,52px);letter-spacing:-.03em;line-height:1.1;margin-bottom:24px}
+.legal h2{font-size:22px;letter-spacing:-.02em;margin:36px 0 10px}
+.legal p{font-size:17px;line-height:1.55;color:var(--body);margin-bottom:12px}
+.legal a{color:inherit;text-underline-offset:3px}
